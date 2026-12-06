@@ -1,0 +1,10 @@
+{
+  "maintenance": false,
+  "autoRebrand": true,
+  "soldOutPages": {
+    "vps": false,
+    "dedicated": false,
+    "webhost": false,
+    "discord": false
+  }
+}

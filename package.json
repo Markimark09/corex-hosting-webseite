@@ -1,0 +1,12 @@
+{
+      "name": "corex-velocity-bridge",
+        "version": "1.0.0",
+          "description": "Node.js PHP-Template-Bridge fuer COREX-Hosting",
+            "main": "server.js",
+              "scripts": {
+                  "start": "node server.js"
+                    },
+                      "dependencies": {
+                          "express": "^4.19.2"
+                            }
+                            }
